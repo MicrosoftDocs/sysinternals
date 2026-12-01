@@ -4,14 +4,14 @@ title: Autologon
 description: Bypass password screen during logon.
 ms:assetid: '121f300c-85cb-418d-8199-48e587d864c3'
 ms:mtpsurl: 'https://technet.microsoft.com/Bb963905(v=MSDN.10)'
-ms.date: 09/17/2020
+ms.date: 12/09/2026
 ---
 
-# Autologon v3.10
+# Autologon v3.11
 
 **By Mark Russinovich**
 
-Published: August 29, 2016
+Published: December 9, 2026
 
 [![Download](media/shared/Download_sm.png)](https://download.sysinternals.com/files/AutoLogon.zip) [**Download Autologon**](https://download.sysinternals.com/files/AutoLogon.zip) **(495 KB)**  
 **Run now** from [Sysinternals Live](https://live.sysinternals.com/Autologon.exe).

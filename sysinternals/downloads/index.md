@@ -47,11 +47,11 @@ tool aimed at troubleshooting Active Directory client applications.
 Undelete Server 2003 Active Directory objects.
 
 [Autologon](autologon.md)  
-*v3.10 (August 29, 2016)*  
+*v3.11 (December 9, 2026)*  
 Bypass password screen during logon.
 
 [Autoruns](autoruns.md)  
-*v14.3 (June 17, 2026)*  
+*v14.31 (December 9, 2026)*  
 See what programs are configured to startup automatically when your
 system boots and you login. Autoruns also shows you the full list of
 Registry and file locations where applications can configure auto-start
@@ -307,7 +307,7 @@ information in different ways on its several different tabs.
 Manage multiple remote desktop connections.
 
 [RegDelNull](regdelnull.md)  
-*v1.11 (July 4, 2016)*  
+*v1.12 (December 9, 2026)*  
 Scan for and delete Registry keys that contain embedded null-characters
 that are otherwise undeleteable by standard Registry-editing tools.
 
@@ -316,7 +316,7 @@ that are otherwise undeleteable by standard Registry-editing tools.
 View the registry space usage for the specified registry key.
 
 [RegJump](regjump.md)  
-*v1.11 (October 12, 2021)*  
+*v1.12 (December 9, 2026)*  
 Jump to the registry path you specify in Regedit.
 
 [SDelete](sdelete.md)  
