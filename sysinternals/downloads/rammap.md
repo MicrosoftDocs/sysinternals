@@ -4,16 +4,16 @@ title: RAMMap
 description: An advanced physical memory analysis utility that presents usage information in several ways on its different tabs.
 ms:assetid: 'e90bb927-b735-4888-bedc-588efd5fd7eb'
 ms:mtpsurl: 'https://learn.microsoft.com/en-us/sysinternals/downloads/rammap'
-ms.date: 03/26/2026
+ms.date: 12/09/2026
 ---
 
-# RAMMap v1.63
+# RAMMap v1.64
 
 **By Mark Russinovich**
 
-Published: March 26, 2026
+Published: December 9, 2026
 
-[![Download](media/shared/Download_sm.png)](https://download.sysinternals.com/files/RAMMap.zip) [**Download RAMMap**](https://download.sysinternals.com/files/RAMMap.zip) **(719 KB)**  
+[![Download](media/shared/Download_sm.png)](https://download.sysinternals.com/files/RAMMap.zip) [**Download RAMMap**](https://download.sysinternals.com/files/RAMMap.zip) **(727 KB)**  
 **Run now** from [Sysinternals Live](https://live.sysinternals.com/RAMMap.exe).
 
 Have you ever wondered exactly how Windows is assigning physical memory,
@@ -52,14 +52,14 @@ manager, please see [Windows Internals, 5<sup>th</sup> Edition](~/resources/wind
   descriptions of all the tools, their features, how to use them for troubleshooting, and example
   real-world cases of their use.
 
-[![Download](media/shared/Download_sm.png)](https://download.sysinternals.com/files/RAMMap.zip) [**Download RAMMap**](https://download.sysinternals.com/files/RAMMap.zip) **(719 KB)**
+[![Download](media/shared/Download_sm.png)](https://download.sysinternals.com/files/RAMMap.zip) [**Download RAMMap**](https://download.sysinternals.com/files/RAMMap.zip) **(727 KB)**
 
 **Run now** from [Sysinternals Live](https://live.sysinternals.com/RAMMap.exe).
 
 **Runs on:**
 
-- Client: Windows Vista and higher.
-- Server: Windows Server 2008 and higher.
+- Client: Windows 11 and higher.
+- Server: Windows Server 2016 and higher.
 
 ## Learn More
 

@@ -4,16 +4,16 @@ title: RegDelNull
 description: Scan for and delete Registry keys that contain embedded null-characters that are otherwise undeleteable by standard Registry-editing tools.
 ms:assetid: '8f4db30a-523f-4482-91d6-f6a68a11126c'
 ms:mtpsurl: 'https://technet.microsoft.com/Bb897448(v=MSDN.10)'
-ms.date: 09/17/2020
+ms.date: 12/09/2026
 ---
 
-# RegDelNull v1.11
+# RegDelNull v1.12
 
 **By Mark Russinovich**
 
-Published: July 4, 2016
+Published: December 9, 2026
 
-[![Download](media/shared/Download_sm.png)](https://download.sysinternals.com/files/Regdelnull.zip) [**Download RegDelNull**](https://download.sysinternals.com/files/Regdelnull.zip) **(511 KB)**
+[![Download](media/shared/Download_sm.png)](https://download.sysinternals.com/files/Regdelnull.zip) [**Download RegDelNull**](https://download.sysinternals.com/files/Regdelnull.zip) **(324 KB)**
 
 ## Introduction
 
@@ -46,10 +46,10 @@ Delete (y/n) y
 Scan complete.
 ```
 
-[![Download](media/shared/Download_sm.png)](https://download.sysinternals.com/files/Regdelnull.zip) [**Download RegDelNull**](https://download.sysinternals.com/files/Regdelnull.zip) **(511 KB)**
+[![Download](media/shared/Download_sm.png)](https://download.sysinternals.com/files/Regdelnull.zip) [**Download RegDelNull**](https://download.sysinternals.com/files/Regdelnull.zip) **(324 KB)**
 
 **Runs on:**
 
-- Client: Windows Vista (32-bit) and higher
-- Server: Windows Server 2008 (32-bit) and higher
+- Client: Windows 11 and higher
+- Server: Windows Server 2016 and higher
 - Nano Server: 2016 and higher
