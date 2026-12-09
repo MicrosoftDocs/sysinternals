@@ -298,7 +298,7 @@ processes running on local or remote computers, running processes
 remotely, rebooting computers, dumping event logs, and more.
 
 [RAMMap](rammap.md)  
-*v1.63 (March 26, 2026)*  
+*v1.64 (December 9, 2026)*  
 An advanced physical memory usage analysis utility that presents usage
 information in different ways on its several different tabs.
 
