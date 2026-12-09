@@ -13,7 +13,7 @@ ms.date: 12/09/2026
 
 Published: December 9, 2026
 
-[![Download](media/shared/Download_sm.png)](https://download.sysinternals.com/files/Regdelnull.zip) [**Download RegDelNull**](https://download.sysinternals.com/files/Regdelnull.zip) **(511 KB)**
+[![Download](media/shared/Download_sm.png)](https://download.sysinternals.com/files/Regdelnull.zip) [**Download RegDelNull**](https://download.sysinternals.com/files/Regdelnull.zip) **(324 KB)**
 
 ## Introduction
 
@@ -46,10 +46,10 @@ Delete (y/n) y
 Scan complete.
 ```
 
-[![Download](media/shared/Download_sm.png)](https://download.sysinternals.com/files/Regdelnull.zip) [**Download RegDelNull**](https://download.sysinternals.com/files/Regdelnull.zip) **(511 KB)**
+[![Download](media/shared/Download_sm.png)](https://download.sysinternals.com/files/Regdelnull.zip) [**Download RegDelNull**](https://download.sysinternals.com/files/Regdelnull.zip) **(324 KB)**
 
 **Runs on:**
 
-- Client: Windows Vista (32-bit) and higher
-- Server: Windows Server 2008 (32-bit) and higher
+- Client: Windows 11 and higher
+- Server: Windows Server 2016 and higher
 - Nano Server: 2016 and higher

@@ -13,7 +13,7 @@ ms.date: 12/09/2026
 
 Published: December 9, 2026
 
-[![Download](media/shared/Download_sm.png)](https://download.sysinternals.com/files/AutoLogon.zip) [**Download Autologon**](https://download.sysinternals.com/files/AutoLogon.zip) **(495 KB)**  
+[![Download](media/shared/Download_sm.png)](https://download.sysinternals.com/files/AutoLogon.zip) [**Download Autologon**](https://download.sysinternals.com/files/AutoLogon.zip) **(290 KB)**  
 **Run now** from [Sysinternals Live](https://live.sysinternals.com/Autologon.exe).
 
 ## Introduction
@@ -41,5 +41,5 @@ username, domain and password as command-line arguments:
 **Note:** When Exchange Activesync password restrictions are in place,
 Windows will not process the autologon configuration.
 
-[![Download](media/shared/Download_sm.png)](https://download.sysinternals.com/files/AutoLogon.zip) [**Download Autologon**](https://download.sysinternals.com/files/AutoLogon.zip) **(495 KB)**  
+[![Download](media/shared/Download_sm.png)](https://download.sysinternals.com/files/AutoLogon.zip) [**Download Autologon**](https://download.sysinternals.com/files/AutoLogon.zip) **(290 KB)**  
 **Run now** from [Sysinternals Live](https://live.sysinternals.com/Autologon.exe).

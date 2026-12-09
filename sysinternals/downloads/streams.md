@@ -13,7 +13,7 @@ ms.date: 12/09/2026
 
 Published: December 9, 2026
 
-[![Download](media/shared/Download_sm.png)](https://download.sysinternals.com/files/Streams.zip) [**Download Streams**](https://download.sysinternals.com/files/Streams.zip) **(499 KB)**
+[![Download](media/shared/Download_sm.png)](https://download.sysinternals.com/files/Streams.zip) [**Download Streams**](https://download.sysinternals.com/files/Streams.zip) **(321 KB)**
 
 ## Introduction
 
@@ -48,10 +48,10 @@ information.
 |                          **-d**                           |     Delete streams.     |
 |            Streams takes wildcards e.g. 'streams \*.txt'. |                         |
 
-[![Download](media/shared/Download_sm.png)](https://download.sysinternals.com/files/Streams.zip) [**Download Streams**](https://download.sysinternals.com/files/Streams.zip) **(499 KB)**
+[![Download](media/shared/Download_sm.png)](https://download.sysinternals.com/files/Streams.zip) [**Download Streams**](https://download.sysinternals.com/files/Streams.zip) **(321 KB)**
 
 **Runs on:**
 
-- Client: Windows Vista and higher
-- Server: Windows Server 2008 and higher
+- Client: Windows 11 and higher
+- Server: Windows Server 2016 and higher
 - Nano Server: 2016 and higher
