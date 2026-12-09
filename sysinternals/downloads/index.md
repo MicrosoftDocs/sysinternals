@@ -260,7 +260,7 @@ Obtain information about a system.
 Terminate local or remote processes.
 
 [PsPing](psping.md)  
-*v2.14 (December 9, 2026)*  
+*v2.13 (August 12, 2026)*  
 Measure network performance.
 
 [PsList](pslist.md)  
