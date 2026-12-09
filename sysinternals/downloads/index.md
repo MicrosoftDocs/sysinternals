@@ -214,7 +214,7 @@ Displays the named pipes on your system, including the number of maximum
 instances and active instances for each pipe.
 
 [PortMon](portmon.md)  
-*v3.04 (December 9, 2026)*  
+*v3.03 (January 12, 2012)*  
 Monitor serial and parallel port activity with this advanced monitoring
 tool. It knows about all standard serial and parallel IOCTLs and even
 shows you a portion of the data being sent and received. Version 3.x has
