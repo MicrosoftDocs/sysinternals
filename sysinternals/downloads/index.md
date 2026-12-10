@@ -352,7 +352,7 @@ Search for ANSI and UNICODE strings in binary images.
 Flush cached data to disk.
 
 [Sysmon](sysmon.md)  
-*v15.23 (December 9, 2026)*  
+*v15.3 (December 9, 2026)*  
 Monitors and reports key system activity via the Windows event log.
 
 [TCPView](tcpview.md)  
