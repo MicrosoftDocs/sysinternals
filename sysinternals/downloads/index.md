@@ -235,7 +235,7 @@ open, which DLLs they have loaded, and more. This uniquely powerful
 utility will even show you who owns each process.
 
 [Process Monitor](procmon.md)  
-*v4.2 (December 9, 2026)*  
+*v4.21 (December 10, 2026)*  
 Monitor file system, Registry, process, thread and DLL activity in
 real-time.
 

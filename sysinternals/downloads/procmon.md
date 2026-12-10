@@ -8,11 +8,11 @@ ms:mtpsurl: 'https://technet.microsoft.com/Bb896645(v=MSDN.10)'
 ms.date: 12/09/2026
 ---
 
-# Process Monitor v4.2
+# Process Monitor v4.21
 
 **By Mark Russinovich**
 
-Published: December 9, 2026
+Published: December 10, 2026
 
 [![Download](media/shared/Download_sm.png)](https://download.sysinternals.com/files/ProcessMonitor.zip) [**Download Process Monitor**](https://download.sysinternals.com/files/ProcessMonitor.zip) **(6.9 MB)**  
 
