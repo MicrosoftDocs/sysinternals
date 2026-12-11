@@ -8,7 +8,7 @@ ms:mtpsurl: 'https://technet.microsoft.com/Dn798348(v=MSDN.10)'
 ms.date: 12/09/2026
 ---
 
-# Sysmon v15.23
+# Sysmon v15.3
 
 **By Mark Russinovich and Thomas Garnier**
 

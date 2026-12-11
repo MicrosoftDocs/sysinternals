@@ -4,7 +4,7 @@ title: Sysinternals Utilities
 description: Evaluate and find out how to install, deploy, and maintain Windows with Sysinternals utilities.
 ms:assetid: 'aefdbd0d-e21b-45ad-8e2b-b69cb8e04d5f'
 ms:mtpsurl: 'https://technet.microsoft.com/Bb545027(v=MSDN.10)'
-ms.date: 12/09/2026
+ms.date: 12/10/2026
 ---
 
 # Sysinternals Utilities Index
@@ -235,7 +235,7 @@ open, which DLLs they have loaded, and more. This uniquely powerful
 utility will even show you who owns each process.
 
 [Process Monitor](procmon.md)  
-*v4.2 (December 9, 2026)*  
+*v4.21 (December 10, 2026)*  
 Monitor file system, Registry, process, thread and DLL activity in
 real-time.
 
@@ -352,7 +352,7 @@ Search for ANSI and UNICODE strings in binary images.
 Flush cached data to disk.
 
 [Sysmon](sysmon.md)  
-*v15.23 (December 9, 2026)*  
+*v15.3 (December 9, 2026)*  
 Monitors and reports key system activity via the Windows event log.
 
 [TCPView](tcpview.md)  
