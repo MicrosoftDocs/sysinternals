@@ -41,7 +41,7 @@ usage syntax.
 ## Using PsExec
 
 See the July 2004 issue of *Windows IT Pro Magazine* for [Mark's
-article](https://www.itprotoday.com/compute-engines/psexec) that covers
+article](https://web.archive.org/web/20221003123000/https:/www.itprotoday.com/windows-server/psexec-explainer-mark-russinovich) that covers
 advanced usage of PsExec.
 
 **Usage:**
