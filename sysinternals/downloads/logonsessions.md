@@ -4,16 +4,16 @@ title: LogonSessions
 description: List the active logon sessions on a system.
 ms:assetid: 'b7415eea-e897-49ba-b304-dd6879718a74'
 ms:mtpsurl: 'https://technet.microsoft.com/Bb896769(v=MSDN.10)'
-ms.date: 12/14/2026
+ms.date: 12/15/2026
 ---
 
 # LogonSessions v1.43
 
 **By Mark Russinovich**
 
-Published: December 14, 2026
+Published: December 15, 2026
 
-[![Download](media/shared/Download_sm.png)](https://download.sysinternals.com/files/logonSessions.zip) [**Download LogonSessions**](https://download.sysinternals.com/files/logonSessions.zip) **(468 KB)**
+[![Download](media/shared/Download_sm.png)](https://download.sysinternals.com/files/logonSessions.zip) [**Download LogonSessions**](https://download.sysinternals.com/files/logonSessions.zip) **(471 KB)**
 
 ## Introduction
 
@@ -52,7 +52,7 @@ C:\>logonsessions -p
      6716: logonsessions.exe
 ```
 
-[![Download](media/shared/Download_sm.png)](https://download.sysinternals.com/files/logonSessions.zip) [**Download LogonSessions**](https://download.sysinternals.com/files/logonSessions.zip) **(468 KB)**
+[![Download](media/shared/Download_sm.png)](https://download.sysinternals.com/files/logonSessions.zip) [**Download LogonSessions**](https://download.sysinternals.com/files/logonSessions.zip) **(471 KB)**
 
 **Runs on:**
 

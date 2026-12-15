@@ -4,7 +4,7 @@ title: Sysinternals Utilities
 description: Evaluate and find out how to install, deploy, and maintain Windows with Sysinternals utilities.
 ms:assetid: 'aefdbd0d-e21b-45ad-8e2b-b69cb8e04d5f'
 ms:mtpsurl: 'https://technet.microsoft.com/Bb545027(v=MSDN.10)'
-ms.date: 12/14/2026
+ms.date: 12/15/2026
 ---
 
 # Sysinternals Utilities Index
@@ -185,7 +185,7 @@ Use Microsoft kernel debuggers to examine a live system.
 See the order in which devices are loaded on your WinNT/2K system.
 
 [LogonSessions](logonsessions.md)  
-*v1.43 (December 14, 2026)*  
+*v1.43 (December 15, 2026)*  
 List the active logon sessions on a system.
 
 [MoveFile](pendmoves.md)  
@@ -352,7 +352,7 @@ Search for ANSI and UNICODE strings in binary images.
 Flush cached data to disk.
 
 [Sysmon](sysmon.md)  
-*v15.31 (December 14, 2026)*  
+*v15.31 (December 15, 2026)*  
 Monitors and reports key system activity via the Windows event log.
 
 [TCPView](tcpview.md)  
@@ -376,5 +376,5 @@ See who owns an Internet address.
 The ultimate Object Manager namespace viewer is here.
 
 [ZoomIt](zoomit.md)
-*v12.33 (December 14, 2026)*  
+*v12.33 (December 15, 2026)*  
 Presentation utility for zooming and drawing on the screen.
